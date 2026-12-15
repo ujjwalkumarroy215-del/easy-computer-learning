@@ -1,0 +1,318 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>easy-computer-learning.in | Learn Computer Skills Easily</title>
+  <style>
+    :root {
+      --bg-body: #f8fafc;
+      --bg-card: #ffffff;
+      --bg-sub: #f1f5f9;
+      --text-main: #1e293b;
+      --text-muted: #475569;
+      --primary: #1e3a8a;
+      --border-color: #cbd5e1;
+    }
+    body.dark-mode {
+      --bg-body: #0f172a;
+      --bg-card: #1e293b;
+      --bg-sub: #334155;
+      --text-main: #f1f5f9;
+      --text-muted: #cbd5e1;
+      --primary: #60a5fa;
+      --border-color: #475569;
+    }
+    * { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; }
+    body { background-color: var(--bg-body); color: var(--text-main); line-height: 1.6; transition: background 0.3s, color 0.3s; }
+    header { background-color: #1e3a8a; color: #ffffff; padding: 16px 32px; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 12px; position: sticky; top: 0; z-index: 100; }
+    header .logo { font-size: 20px; font-weight: 700; }
+    nav { display: flex; align-items: center; flex-wrap: wrap; gap: 16px; }
+    nav a { color: #ffffff; text-decoration: none; font-weight: 500; }
+    nav a:hover { text-decoration: underline; }
+    .dark-btn { background: #ffffff; color: #1e3a8a; border: none; padding: 6px 14px; border-radius: 20px; font-weight: 700; cursor: pointer; font-size: 13px; }
+    .hero { background: linear-gradient(135deg, #1e3a8a, #2563eb); color: white; text-align: center; padding: 55px 20px; }
+    .hero h1 { font-size: 32px; margin-bottom: 12px; }
+    .hero p { font-size: 17px; max-width: 650px; margin: 0 auto 24px; opacity: 0.95; }
+    .hero a { display: inline-block; background: #ffffff; color: #1e3a8a; padding: 12px 26px; border-radius: 6px; font-weight: 700; text-decoration: none; }
+    .container { max-width: 1000px; margin: 40px auto; padding: 0 20px; }
+    .card-box { max-width: 850px; margin: 35px auto; padding: 26px; background: var(--bg-card); border-radius: 12px; box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08); }
+    .section-title { text-align: center; font-size: 25px; color: var(--primary); margin-bottom: 16px; }
+    .courses-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 24px; }
+    .course-card { background: var(--bg-card); padding: 24px; border-radius: 10px; box-shadow: 0 4px 12px rgba(0, 0, 0, 0.06); display: flex; flex-direction: column; justify-content: space-between; border: 1px solid var(--border-color); }
+    .badge { display: inline-block; background: #dbeafe; color: #1e40af; font-size: 12px; font-weight: 700; padding: 4px 10px; border-radius: 20px; margin-bottom: 10px; }
+    .course-card h3 { font-size: 20px; margin-bottom: 10px; }
+    .course-card p { color: var(--text-muted); font-size: 15px; margin-bottom: 20px; }
+    .btn-primary { background: #1e3a8a; color: #ffffff; border: none; padding: 11px 18px; border-radius: 6px; font-weight: 600; cursor: pointer; font-size: 15px; transition: 0.2s; }
+    .btn-primary:hover { background: #1d4ed8; }
+    .btn-secondary { background: var(--bg-sub); color: var(--text-main); border: 1px solid var(--border-color); padding: 9px 16px; border-radius: 6px; font-weight: 600; cursor: pointer; font-size: 14px; }
+    #lesson-view { display: none; border-left: 5px solid #2563eb; }
+    .lesson-item { background: var(--bg-sub); padding: 16px; border-radius: 8px; margin-bottom: 14px; }
+    .lesson-item h4 { color: var(--primary); margin-bottom: 6px; font-size: 18px; }
+    .quiz-q { background: var(--bg-sub); padding: 16px; border-radius: 8px; margin-bottom: 14px; }
+    .quiz-q p { font-weight: 600; margin-bottom: 10px; }
+    .quiz-q label { display: block; margin-bottom: 6px; cursor: pointer; }
+    input[type="text"], input[type="email"], textarea, select { width: 100%; padding: 11px; border-radius: 6px; background: var(--bg-card); color: var(--text-main); border: 1px solid var(--border-color); font-size: 15px; margin-bottom: 12px; }
+    table { width: 100%; border-collapse: collapse; margin-top: 12px; }
+    th { background: var(--bg-sub); color: var(--primary); font-weight: 700; }
+    th, td { padding: 11px; border-bottom: 1px solid var(--border-color); text-align: left; }
+    .cert-preview { display: none; margin-top: 24px; padding: 36px; border: 8px double #1e3a8a; background: #fffbeb; color: #1e293b; text-align: center; border-radius: 8px; }
+    footer { background: #0f172a; color: #cbd5e1; text-align: center; padding: 18px; margin-top: 50px; font-size: 14px; }
+    @media print {
+      body * { visibility: hidden; }
+      #cert-box, #cert-box * { visibility: visible; }
+      #cert-box { position: absolute; left: 0; top: 0; width: 100%; }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <div class="logo">easy-computer-learning.in</div>
+    <nav>
+      <a href="#">Home</a>
+      <a href="#courses">Courses</a>
+      <a href="#mcq-quiz-section">MCQ Quiz</a>
+      <a href="#typing-test-section">Typing Test</a>
+      <a href="#shortcuts-section">Shortcuts</a>
+      <a href="#certificate-section">Certificate</a>
+      <a href="#contact-section">Contact</a>
+      <button type="button" class="dark-btn" id="dark-toggle" onclick="toggleDarkMode()">🌙 Dark Mode</button>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <h1>Learn Computer Skills Easily From Home</h1>
+    <p>Step-by-step tutorials, Practice MCQ Quizzes, Typing Speed Test, Keyboard Shortcuts, and Free Completion Certificates.</p>
+    <a href="#courses">Explore Free Courses</a>
+  </section>
+
+  <main>
+    <div class="container" id="courses">
+      <h2 class="section-title">Our Popular Courses</h2>
+      <div class="courses-grid">
+        <div class="course-card">
+          <div>
+            <span class="badge">Beginner</span>
+            <h3>Computer Fundamentals</h3>
+            <p>Learn what a computer is, how to use Windows 10/11, file management, and essential keyboard shortcuts.</p>
+          </div>
+          <button type="button" class="btn-primary" style="width:100%;" onclick="openCourse('fundamentals')">Start Learning &rarr;</button>
+        </div>
+
+        <div class="course-card">
+          <div>
+            <span class="badge">Office Productivity</span>
+            <h3>MS Office (Word, Excel, PPT)</h3>
+            <p>Create professional documents, master Excel formulas, and design impactful presentations for office work.</p>
+          </div>
+          <button type="button" class="btn-primary" style="width:100%;" onclick="openCourse('msoffice')">Start Learning &rarr;</button>
+        </div>
+
+        <div class="course-card">
+          <div>
+            <span class="badge">Web Development</span>
+            <h3>HTML &amp; CSS Basics</h3>
+            <p>Learn how to design your own website from scratch using Visual Studio Code with practical examples.</p>
+          </div>
+          <button type="button" class="btn-primary" style="width:100%;" onclick="openCourse('webdev')">Start Learning &rarr;</button>
+        </div>
+      </div>
+    </div>
+
+    <div id="lesson-view" class="card-box">
+      <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:16px; flex-wrap:wrap; gap:10px;">
+        <h2 class="section-title" id="lesson-course-title" style="margin-bottom:0;">Course Lessons &amp; Study Notes</h2>
+        <button type="button" class="btn-secondary" onclick="closeCourse()">Close Notes ✕</button>
+      </div>
+      <div id="lesson-content"></div>
+    </div>
+
+    <section class="card-box" id="mcq-quiz-section">
+      <h2 class="section-title">Practice MCQ Quiz</h2>
+      <p style="text-align: center; color: var(--text-muted); margin-bottom: 18px;">Select a topic to test your computer knowledge:</p>
+      <div style="display: flex; gap: 10px; justify-content: center; flex-wrap: wrap; margin-bottom: 22px;">
+        <button type="button" class="btn-primary" onclick="loadQuiz('fundamentals')">Computer Fundamentals</button>
+        <button type="button" class="btn-primary" onclick="loadQuiz('msoffice')">MS Office</button>
+        <button type="button" class="btn-primary" onclick="loadQuiz('webdev')">HTML &amp; CSS</button>
+      </div>
+      <div id="quiz-container"></div>
+      <div id="quiz-score-box" style="display: none; text-align: center; margin-top: 18px; padding: 14px; background: #dbeafe; color: #1e3a8a; border-radius: 8px; font-size: 18px; font-weight: bold;"></div>
+    </section>
+
+    <section class="card-box" id="typing-test-section">
+      <h2 class="section-title">Typing Speed Test (WPM &amp; Accuracy)</h2>
+      <p style="text-align: center; color: var(--text-muted); margin-bottom: 16px;">Start typing the sentence below to check your speed in 30 seconds:</p>
+      <div style="display: flex; justify-content: space-around; background: var(--bg-sub); padding: 12px; border-radius: 8px; margin-bottom: 16px; font-weight: bold;">
+        <span>Time Left: <strong id="typing-time">30s</strong></span>
+        <span>Speed: <strong id="typing-wpm">0 WPM</strong></span>
+        <span>Accuracy: <strong id="typing-acc">100%</strong></span>
+      </div>
+      <p id="typing-sample" style="padding: 15px; background: var(--bg-sub); border: 1px solid var(--border-color); border-radius: 8px; font-size: 16px; margin-bottom: 14px; user-select: none;">A computer is an electronic machine that processes data and makes our daily work fast and easy. Learning basic typing and MS Office helps students succeed in every office job.</p>
+      <textarea id="typing-input" rows="3" placeholder="Start typing here..." oninput="handleTyping()"></textarea>
+      <div style="text-align: center;">
+        <button type="button" class="btn-primary" onclick="resetTypingTest()">Restart Test</button>
+      </div>
+    </section>
+
+    <section class="card-box" id="shortcuts-section">
+  <script>
+    function toggleDarkMode() {
+      document.body.classList.toggle('dark-mode');
+      const btn = document.getElementById('dark-toggle');
+      btn.textContent = document.body.classList.contains('dark-mode') ? '☀️ Light Mode' : '🌙 Dark Mode';
+    }
+
+    const courseData = {
+      fundamentals: {
+        title: "Computer Fundamentals - Study Notes",
+        lessons: [
+          { heading: "Lesson 1: What is a Computer?", text: "A computer is an electronic device that accepts raw data (Input), processes it using the CPU (Processing), and gives meaningful results (Output). Major parts include Monitor, CPU, Keyboard, and Mouse." },
+          { heading: "Lesson 2: Hardware vs Software", text: "Hardware refers to physical parts you can touch (RAM, Hard Disk, Keyboard). Software refers to programs and operating systems (Windows 11, MS Word, Chrome) that tell hardware what to do." },
+          { heading: "Lesson 3: File Management in Windows", text: "Use File Explorer (Win + E) to organize files into folders. Use Ctrl + C to copy, Ctrl + V to paste, and F2 to rename any file quickly." }
+        ]
+      },
+      msoffice: {
+        title: "MS Office (Word, Excel, PPT) - Study Notes",
+        lessons: [
+          { heading: "Lesson 1: Microsoft Word Basics", text: "MS Word is used for creating letters, resumes, and reports. Use formatting tools like Bold (Ctrl+B), Italic (Ctrl+I), Alignment, and Page Margins for clean documents." },
+          { heading: "Lesson 2: Microsoft Excel Formulas", text: "Excel organizes data in rows and columns. Essential formulas start with '=' such as =SUM(A1:A5), =AVERAGE(B1:B5), and =IF(C1>=33, 'Pass', 'Fail')." },
+          { heading: "Lesson 3: Microsoft PowerPoint", text: "PowerPoint helps build visual slide decks. Keep text short, use bullet points, add slide transitions, and press F5 to start your presentation." }
+        ]
+      },
+      webdev: {
+        title: "HTML & CSS Basics - Study Notes",
+        lessons: [
+          { heading: "Lesson 1: Introduction to HTML", text: "HTML (HyperText Markup Language) creates the structure of a webpage using tags like <h1> for headings, <p> for paragraphs, <a> for links, and <img> for images." },
+          { heading: "Lesson 2: Styling with CSS", text: "CSS (Cascading Style Sheets) controls colors, fonts, spacing, and layout. You can style elements using properties like color, background-color, padding, and display: flex." },
+          { heading: "Lesson 3: Building Your First Page", text: "Open Visual Studio Code, create an index.html file, write basic HTML tags, and open the file in Chrome to see your live webpage." }
+        ]
+      }
+    };
+
+    function openCourse(courseKey) {
+      const course = courseData[courseKey];
+      if (!course) return;
+      document.getElementById('lesson-course-title').textContent = course.title;
+      const container = document.getElementById('lesson-content');
+      container.innerHTML = course.lessons.map(l => `
+        <div class="lesson-item">
+          <h4>${l.heading}</h4>
+          <p>${l.text}</p>
+        </div>
+      `).join('');
+      const lessonView = document.getElementById('lesson-view');
+      lessonView.style.display = 'block';
+      lessonView.scrollIntoView({ behavior: 'smooth' });
+    }
+
+    function closeCourse() {
+      document.getElementById('lesson-view').style.display = 'none';
+    }
+
+    const quizData = {
+      fundamentals: [
+        { q: "1. Which part is known as the brain of the computer?", options: ["Monitor", "CPU", "Keyboard", "Mouse"], ans: 1 },
+        { q: "2. Which of the following is an Input device?", options: ["Printer", "Speaker", "Scanner", "Monitor"], ans: 2 },
+        { q: "3. What does RAM stand for?", options: ["Read Access Memory", "Random Access Memory", "Run All Memory", "Rapid Action Machine"], ans: 1 }
+      ],
+      msoffice: [
+        { q: "1. Every formula in MS Excel must start with which symbol?", options: ["+", "#", "=", "@"], ans: 2 },
+        { q: "2. Which shortcut key is used to save a document in MS Word?", options: ["Ctrl + P", "Ctrl + S", "Ctrl + A", "Ctrl + Z"], ans: 1 },
+        { q: "3. Which MS Office app is best for creating slide presentations?", options: ["MS Word", "MS Access", "MS Excel", "MS PowerPoint"], ans: 3 }
+      ],
+      webdev: [
+        { q: "1. What does HTML stand for?", options: ["Hyper Text Markup Language", "High Tech Modern Language", "Hyperlink Text Management", "Home Tool Markup Language"], ans: 0 },
+        { q: "2. Which tag is used for the largest heading in HTML?", options: ["<head>", "<h6>", "<h1>", "<header>"], ans: 2 },
+        { q: "3. Which CSS property changes the text color?", options: ["font-color", "text-style", "color", "background"], ans: 2 }
+      ]
+    };
+
+    let currentQuizTopic = '';
+
+    function loadQuiz(topic) {
+      currentQuizTopic = topic;
+      const questions = quizData[topic];
+      const container = document.getElementById('quiz-container');
+      document.getElementById('quiz-score-box').style.display = 'none';
+      let html = questions.map((item, idx) => `
+        <div class="quiz-q">
+          <p>${item.q}</p>
+          ${item.options.map((opt, optIdx) => `
+            <label><input type="radio" name="q${idx}" value="${optIdx}"> ${opt}</label>
+          `).join('')}
+        </div>
+      `).join('');
+      html += `<div style="text-align:center;"><button type="button" class="btn-primary" onclick="submitQuiz()">Submit Quiz</button></div>`;
+      container.innerHTML = html;
+    }
+
+    function submitQuiz() {
+      const questions = quizData[currentQuizTopic];
+      let score = 0;
+      questions.forEach((item, idx) => {
+        const selected = document.querySelector(`input[name="q${idx}"]:checked`);
+        if (selected && parseInt(selected.value) === item.ans) score++;
+      });
+      const scoreBox = document.getElementById('quiz-score-box');
+      scoreBox.style.display = 'block';
+      scoreBox.textContent = `You scored ${score} out of ${questions.length}!`;
+    }
+
+    let timer = null, timeLeft = 30, isTypingStarted = false;
+
+    function handleTyping() {
+      const sample = document.getElementById('typing-sample').textContent.trim();
+      const input = document.getElementById('typing-input').value;
+      if (!isTypingStarted && input.length > 0) {
+        isTypingStarted = true;
+        timer = setInterval(() => {
+          timeLeft--;
+          document.getElementById('typing-time').textContent = timeLeft + 's';
+          if (timeLeft <= 0) { clearInterval(timer); document.getElementById('typing-input').disabled = true; }
+        }, 1000);
+      }
+      let correctChars = 0;
+      for (let i = 0; i < input.length; i++) { if (input[i] === sample[i]) correctChars++; }
+      document.getElementById('typing-acc').textContent = (input.length > 0 ? Math.round((correctChars / input.length) * 100) : 100) + '%';
+      const elapsedMinutes = (30 - timeLeft) / 60 || (1 / 60);
+      const words = input.trim().split(/\s+/).filter(w => w.length > 0).length;
+      document.getElementById('typing-wpm').textContent = Math.round(words / elapsedMinutes) + ' WPM';
+    }
+
+    function resetTypingTest() {
+      clearInterval(timer); timeLeft = 30; isTypingStarted = false;
+      const inputBox = document.getElementById('typing-input');
+      inputBox.value = ''; inputBox.disabled = false;
+      document.getElementById('typing-time').textContent = '30s';
+      document.getElementById('typing-wpm').textContent = '0 WPM';
+      document.getElementById('typing-acc').textContent = '100%';
+    }
+
+    function filterShortcuts() {
+      const query = document.getElementById('shortcut-search').value.toLowerCase();
+      document.querySelectorAll('#shortcuts-body tr').forEach(row => {
+        row.style.display = row.textContent.toLowerCase().includes(query) ? '' : 'none';
+      });
+    }
+
+    function generateCertificate() {
+      const name = document.getElementById('cert-name').value.trim();
+      const course = document.getElementById('cert-course').value;
+      if (!name) { alert("Please enter your full name first!"); return; }
+      document.getElementById('display-cert-name').textContent = name;
+      document.getElementById('display-cert-course').textContent = course;
+      document.getElementById('display-cert-date').textContent = new Date().toLocaleDateString('en-IN');
+      const certBox = document.getElementById('cert-box');
+      certBox.style.display = 'block';
+      certBox.scrollIntoView({ behavior: 'smooth' });
+    }
+
+    function submitContact(e) {
+      e.preventDefault();
+      document.getElementById('contact-status').textContent = "Thank you! Your message has been received.";
+      e.target.reset();
+    }
+  </script>
+</body>
+</html>
