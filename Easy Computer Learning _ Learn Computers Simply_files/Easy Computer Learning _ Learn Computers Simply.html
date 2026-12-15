@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="google-site-verification" content="A_PS5LCFUplEvJehsbYV_VUk_kB0Vi0HcmKNODEXfRs">
+  <meta name="theme-color" content="#1e3a8a">
+  <title>Easy Computer Learning | Learn Computers Simply</title>
+  <meta name="description" content="Learn computer fundamentals, Microsoft Office, and HTML & CSS easily from home with step-by-step tutorials.">
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body { font-family: Arial, sans-serif; line-height: 1.6; color: #1f2937; background-color: #f9fafb; }
+    a { text-decoration: none; color: inherit; }
+
+    /* Header */
+    header { background: #ffffff; border-bottom: 1px solid #e5e7eb; padding: 16px 24px; position: sticky; top: 0; z-index: 100; }
+    .nav-container { max-width: 1000px; margin: 0 auto; display: flex; justify-content: space-between; align-items: center; }
+    .logo { font-size: 20px; font-weight: bold; color: #1e3a8a; }
+    nav a { margin-left: 20px; font-weight: 600; color: #374151; }
+    nav a:hover { color: #1e3a8a; }
+
+    /* Hero */
+    .hero { background: linear-gradient(135deg, #1e3a8a, #2563eb); color: white; text-align: center; padding: 60px 20px; }
+    .hero h1 { font-size: 32px; margin-bottom: 12px; }
+    .hero p { font-size: 18px; max-width: 650px; margin: 0 auto 24px; opacity: 0.95; }
+    .btn { display: inline-block; background: #ffffff; color: #1e3a8a; padding: 12px 24px; border-radius: 6px; font-weight: bold; }
+    .btn:hover { background: #f3f4f6; }
+
+    /* Courses Container */
+    .container { max-width: 900px; margin: 40px auto; padding: 0 20px; }
+    .section-title { text-align: center; font-size: 28px; color: #1e3a8a; margin-bottom: 30px; }
+
+    .module-card { background: #ffffff; border: 1px solid #e5e7eb; border-radius: 10px; padding: 24px; margin-bottom: 30px; box-shadow: 0 2px 6px rgba(0,0,0,0.04); }
+    .badge { display: inline-block; background: #dbeafe; color: #1e3a8a; font-size: 12px; font-weight: bold; padding: 4px 10px; border-radius: 20px; margin-bottom: 8px; }
+    .module-card h2 { color: #1e3a8a; font-size: 22px; margin-bottom: 8px; }
+    .module-desc { color: #4b5563; margin-bottom: 18px; }
+
+    /* Accordion Lessons */
+    details { border: 1px solid #d1d5db; border-radius: 6px; margin-bottom: 12px; background: #f8fafc; overflow: hidden; }
+    summary { padding: 14px 16px; font-weight: bold; cursor: pointer; list-style: none; display: flex; justify-content: space-between; align-items: center; color: #111827; }
+    summary:hover { background: #eff6ff; color: #1e3a8a; }
+    summary::after { content: "▼ Read Notes"; font-size: 13px; color: #2563eb; }
+    details[open] summary::after { content: "▲ Close"; }
+    details[open] summary { border-bottom: 1px solid #d1d5db; background: #eff6ff; color: #1e3a8a; }
+
+    .lesson-content { padding: 18px; background: #ffffff; color: #374151; font-size: 15px; }
+    .lesson-content h4 { color: #1e3a8a; margin: 12px 0 6px; }
+    .lesson-content ul { padding-left: 20px; margin-bottom: 10px; }
+    .lesson-content li { margin-bottom: 6px; }
+    .tip-box { background: #f0fdf4; border-left: 4px solid #16a34a; padding: 10px 14px; margin-top: 10px; border-radius: 4px; }
+
+    /* Contact Section */
+    .contact-box { background: #ffffff; border: 1px solid #e5e7eb; border-radius: 10px; padding: 28px; margin-top: 40px; }
+    .contact-box h2 { color: #1e3a8a; margin-bottom: 8px; }
+    .form-group { margin-bottom: 15px; }
+    label { display: block; font-weight: bold; margin-bottom: 5px; font-size: 14px; }
+    input, textarea { width: 100%; padding: 10px; border: 1px solid #d1d5db; border-radius: 6px; font-size: 15px; }
+    .submit-btn { background: #1e3a8a; color: white; border: none; padding: 12px 24px; border-radius: 6px; font-size: 16px; font-weight: bold; cursor: pointer; }
+    .submit-btn:hover { background: #1d4ed8; }
+
+    /* Footer */
+    footer { text-align: center; padding: 24px; background: #111827; color: #9ca3af; margin-top: 50px; font-size: 14px; }
+  </style>
+</head>
+<body>
+
+  <!-- Header -->
+  <header>
+    <div class="nav-container">
+      <a href="#home" class="logo">easy-computer-learning.in</a>
+      <nav>
+        <a href="#home">Home</a>
+        <a href="#courses">Courses</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section id="home" class="hero">
+    <h1>Learn Computer Skills Easily From Home</h1>
+    <p>Master Basic Computers, MS Office, Internet Tips, and Web Development with simple, step-by-step tutorials.</p>
+    <a href="#courses" class="btn">Explore Courses &rarr;</a>
+  </section>
+
+  <!-- Main Courses Content -->
+  <div id="courses" class="container">
+    <h2 class="section-title">Course Lessons &amp; Study Notes</h2>
+
+    <!-- MODULE 1 -->
+    <div class="module-card">
+      <span class="badge">Beginner</span>
+      <h2>Module 1: Computer Fundamentals</h2>
+      <p class="module-desc">Learn what a computer is, how to use Windows 10/11, file management, and essential keyboard shortcuts.</p>
+
+      <details>
+        <summary>Lesson 1: Hardware &amp; Software Basics (CPU, RAM, Storage)</summary>
+        <div class="lesson-content">
+          <p>Computer do main hisson se milkar banta hai: <strong>Hardware</strong> aur <strong>Software</strong>.</p>
+          <h4>1. Hardware kya hai?</h4>
+          <p>Computer ke physical parts jinhe hum dekh aur chhoo sakte hain:</p>
+          <ul>
+            <li><strong>Input Devices:</strong> Keyboard, Mouse, Scanner, Microphone.</li>
+            <li><strong>Output Devices:</strong> Monitor, Printer, Speaker.</li>
+            <li><strong>CPU (Central Processing Unit):</strong> Ise computer ka <em>Brain (Dimag)</em> kehte hain jo saari processing karta hai.</li>
+          </ul>
+          <h4>2. RAM vs Storage (Hard Disk / SSD)</h4>
+          <ul>
+            <li><strong>RAM (Random Access Memory):</strong> Ye temporary memory hai. Computer band hote hi iska data mit jata hai.</li>
+            <li><strong>Storage (HDD / SSD):</strong> Ye permanent memory hai jisme files, photos aur software hamesha save rehte hain.</li>
+          </ul>
+          <h4>3. Software kya hai?</h4>
+          <p>Programs ka group jo hardware ko chalata hai. Jaise: <strong>System Software</strong> (Windows 10/11) aur <strong>Application Software</strong> (MS Word, Chrome).</p>
+        </div>
+      </details>
+
+      <details>
+        <summary>Lesson 2: Windows 10/11 Desktop, Settings &amp; Control Panel</summary>
+        <div class="lesson-content">
+          <ul>
+            <li><strong>Desktop:</strong> Computer on hone ke baad jo pehli screen dikhti hai, jahan Icons, Taskbar aur Start Menu hota hai.</li>
+            <li><strong>Taskbar:</strong> Screen ke sabse neeche ki patti jahan Start button, open apps, Wi-Fi, aur Time dikhta hai.</li>
+            <li><strong>Windows Settings (Win + I):</strong> Yahan se aap Wi-Fi, Bluetooth, Display brightness, Wallpaper aur Windows Update manage kar sakte hain.</li>
+            <li><strong>Control Panel:</strong> Purane aur advanced settings ke liye, jaise kisi software ko Uninstall karna ya Mouse/Keyboard settings badalna.</li>
+          </ul>
+        </div>
+      </details>
+
+      <details>
+        <summary>Lesson 3: File &amp; Folder Management (Copy, Paste, Rename, Zip)</summary>
+        <div class="lesson-content">
+          <ul>
+            <li><strong>Folder Banana:</strong> Desktop par Right-Click karein &rarr; <em>New</em> &rarr; <em>Folder</em> par click karein (Shortcut: <code>Ctrl + Shift + N</code>).</li>
+            <li><strong>Copy &amp; Paste:</strong> File ko select karke <code>Ctrl + C</code> dabayein, aur nayi jagah jakar <code>Ctrl + V</code> dabayein.</li>
+            <li><strong>Cut (Move) &amp; Paste:</strong> File ko ek jagah se hatakar doosri jagah le jaane ke liye <code>Ctrl + X</code> aur phir <code>Ctrl + V</code> dabayein.</li>
+            <li><strong>Rename:</strong> File par click karke <code>F2</code> dabayein aur naya naam likhein.</li>
+            <li><strong>Zip File Banana:</strong> Kayi files ko ek folder mein rakhkar Right-Click karein &rarr; <em>Compress to ZIP file</em> par click karein.</li>
+          </ul>
+        </div>
+      </details>
+
+      <details>
+        <summary>Lesson 4: Top 20 Keyboard Shortcuts (Ctrl+C, Ctrl+V, Alt+Tab)</summary>
+        <div class="lesson-content">
+          <ul>
+            <li><code>Ctrl + C</code> : Copy karna</li>
+            <li><code>Ctrl + X</code> : Cut karna</li>
+            <li><code>Ctrl + V</code> : Paste karna</li>
+            <li><code>Ctrl + Z</code> : Undo (pichhla kaam wapas lana)</li>
+            <li><code>Ctrl + Y</code> : Redo</li>
+            <li><code>Ctrl + A</code> : Sab kuch ek saath Select karna</li>
+            <li><code>Ctrl + S</code> : File Save karna</li>
+            <li><code>Ctrl + P</code> : Print nikalna</li>
+            <li><code>Ctrl + F</code> : Page mein koi shabd dhundhna (Find)</li>
+            <li><code>Alt + Tab</code> : Ek open app se doosre app par jana</li>
+            <li><code>Alt + F4</code> : Chalu program ya computer band karna</li>
+            <li><code>Win + D</code> : Seedha Desktop par aana</li>
+            <li><code>Win + E</code> : File Explorer kholna</li>
+            <li><code>Win + L</code> : Computer Lock karna</li>
+            <li><code>Win + Shift + S</code> : Screen ka screenshot lena</li>
+          </ul>
+        </div>
+      </details>
+    </div>
+
+    <!-- MODULE 2 -->
+    <div class="module-card">
+      <span class="badge">Office Productivity</span>
+      <h2>Module 2: MS Office (Word, Excel, PPT)</h2>
+      <p class="module-desc">Create professional documents, master Excel formulas, and design impactful presentations for office work.</p>
+
+      <details>
+        <summary>Lesson 1 (MS Word): Document Formatting, Tables, Resume &amp; PDF Export</summary>
